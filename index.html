@@ -685,8 +685,12 @@
     .hole-wrap { gap: 3px; }
     .panel { padding-top: 10px; padding-bottom: 10px; }
     .message { margin-bottom: 7px; font-size: 17px; }
-    .panel-note { margin-top: 7px; }
+    .panel-note { margin-top: 5px; }
     .btn-fold, .btn-call { min-height: 60px; }
+    .result { gap: 6px; }
+    .result-hands { gap: 3px; }
+    .result-hand { padding: 5px 10px; }
+    .btn-next { min-height: 50px; }
   }
   @media (max-height: 500px) and (orientation: landscape) and (max-width: 899px) {
     .page { padding-top: 6px; padding-bottom: 6px; }
@@ -844,7 +848,7 @@
   function cardText(c) { return rtxt(c.r) + SUITS[c.s].sym; }
   function cardRed(c) { return SUITS[c.s].red; }
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
-  function signed(n) { return n > 0 ? '+' + fmt(n) : (n < 0 ? '-' + fmt(Math.abs(n)) : '±0'); }
+  function signed(n) { return n > 0 ? '+' + fmt(n) : (n < 0 ? '-' + fmt(Math.abs(n)) : '0'); }
   function $(id) { return document.getElementById(id); }
 
   var ui = {
